@@ -1,0 +1,17 @@
+{
+  "name": "grant-stream-contracts",
+  "version": "1.0.0",
+  "description": "DAO grant governance contracts with snapshot-based voting",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
